@@ -38,6 +38,7 @@ curl_close($ch);
                 <p><strong>Estreno:</strong> <?= $data['release_date'] ?></p>
 
                 <p>La sigueinte es:<?= $data["following_production"]["title"] ?></p>
+                <p>Hola</p>
             </div>
         <?php else: ?>
             <p style="color: white; text-align: center;">No se pudo cargar la información.</p>
